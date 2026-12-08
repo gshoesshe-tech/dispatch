@@ -1,6 +1,8 @@
 # 2FLY Dispatch
 
-The separate staff shipment tracker at `https://2flyshipment.netlify.app`.
+The separate staff shipment tracker at `https://2flydispatch.netlify.app`.
+Netlify connects this repository to that site. The older `2flyshipment` site was
+manually deployed; both frontends use the same Worker, records, photos, and staff keys.
 This restores the staff-key frontend that was actually deployed, replacing the
 older direct-Supabase source previously stored in this repository.
 
