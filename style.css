@@ -2,3 +2,17 @@
 @media(max-width:700px){header{padding:16px 18px;flex-wrap:wrap}.brand{font-size:14px}#account{font-size:12px;max-width:100%;flex-wrap:wrap}#staff{overflow-wrap:anywhere}.heading{flex-direction:column;align-items:flex-start}.heading .primary{width:100%}h1{font-size:34px}main{margin-top:25px;padding:0 16px}.toolbar{padding:16px;flex-wrap:wrap}.toolbar input{flex-basis:100%}.entry{grid-template-columns:1fr auto;padding:18px;gap:12px}.entry>div:nth-child(2){grid-row:2}.entry>div:nth-child(4){grid-row:3;grid-column:1/-1}.entry>button{grid-column:2;grid-row:2}.grid{grid-template-columns:1fr}.photos{grid-template-columns:1fr 1fr}footer{flex-wrap:wrap;padding:16px}.login{padding:24px;margin:35px auto}.empty{padding:45px 20px}}
 
 .badge.packed{background:#edf1e9;color:#69775e}.badge.waybill{background:#e7effb;color:#476793}#dispatch{width:100%;margin-top:12px}.photos small{display:block;line-height:1.5}
+
+/* Selecting an existing Numbers order */
+.order-search{display:flex;gap:12px;align-items:end;margin:20px 0}
+.order-search label{flex:1;margin:0}
+.order-result{display:flex;flex-direction:column;align-items:flex-start;gap:8px;width:100%;padding:18px;text-align:left;background:#fff;color:var(--ink,#152d33);border:1px solid #d5e0d2;border-radius:12px;margin:12px 0;font-size:1rem;line-height:1.45;white-space:normal}
+.order-result:hover:not(:disabled){background:#f3f8e8;border-color:#80a527}
+.order-result:disabled{opacity:.6;cursor:not-allowed}
+.order-result small{font-size:.875rem}
+.order-result .order-items{font-size:.9375rem}
+.selected-order-items{padding:16px;background:#f3f8e8;border-radius:8px;line-height:1.7}
+#orderSearchMessage{line-height:1.6}
+#formError button{display:block;margin-top:12px}
+input[readonly]{background:#f2f5f1;cursor:default}
+@media(max-width:520px){.order-search{flex-direction:column;align-items:stretch}.order-search label{width:100%}}
