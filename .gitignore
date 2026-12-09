@@ -6,3 +6,6 @@ mobile/www/
 *.pk8
 *.p12
 signing/
+
+qa/node_modules/
+qa/*.png
