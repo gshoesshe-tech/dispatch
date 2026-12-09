@@ -1,0 +1,13 @@
+{
+  "name": "2FLY Dispatch",
+  "package": "com.twofly.dispatch",
+  "version": "1.0.0",
+  "versionCode": 1,
+  "minAndroid": "7.0",
+  "apk": "2FLY-Dispatch-v1.0.0.apk",
+  "bytes": 5766942,
+  "sha256": "ebb9cf5d205dde5f51a817182ffeba87f6c24b5c3211adb6c4796df5a25dc671",
+  "signerSha256": "dc3859a9de90893f8c8883b8a3e52fc947db36054705ab58665ff49d7e1c9b58",
+  "sourceCommit": "161b158f2165c12171bdbaefc90e0e020262ae27",
+  "buildRun": "https://github.com/gshoesshe-tech/dispatch/actions/runs/48265152668"
+}
