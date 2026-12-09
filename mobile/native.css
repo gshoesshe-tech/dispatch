@@ -1,0 +1,21 @@
+html{overscroll-behavior-y:none}
+body{padding-bottom:env(safe-area-inset-bottom);-webkit-tap-highlight-color:transparent}
+header{padding-top:max(16px,env(safe-area-inset-top))}
+button,.filebutton,input,select{min-height:48px}
+input,textarea,select{font-size:16px}
+dialog{max-height:calc(100dvh - 24px);overscroll-behavior:contain}
+.native-version{text-align:center;font-size:12px;color:#526159;margin:18px}
+.native-offline{position:sticky;top:0;z-index:100;background:#fff1c4;color:#523d0a;padding:10px 16px;font-size:14px}
+@media(max-width:600px){
+ header{padding-left:16px;padding-right:16px;gap:10px}
+ #account{gap:8px}#account #staff{max-width:90px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+ main{padding:18px 12px}.heading{gap:12px}.heading .primary{width:100%}
+ .toolbar{display:grid;grid-template-columns:1fr auto}.toolbar input{grid-column:1/-1}
+ .tab{font-size:14px;padding:12px 8px;white-space:normal}
+ dialog{width:calc(100% - 16px);padding:18px;border-radius:16px}
+ .grid{grid-template-columns:1fr}.upload .grid{grid-template-columns:1fr 1fr}
+ .actions{position:sticky;bottom:-18px;background:white;padding:12px 0;margin-bottom:-4px;border-top:1px solid #dae2d9}
+ .actions button{flex:1}.filebutton{font-size:15px}
+}
+.native-viewer { width:96vw; max-width:1000px; max-height:95dvh; padding:12px; }
+.native-viewer img { display:block; width:100%; height:auto; margin-top:12px; }

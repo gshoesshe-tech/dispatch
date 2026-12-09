@@ -6,3 +6,9 @@
   Permissions-Policy: geolocation=(), microphone=()
 /config.js
   Cache-Control: no-store
+/download.html
+  Cache-Control: no-store
+/downloads/*.apk
+  Content-Type: application/vnd.android.package-archive
+  Content-Disposition: attachment
+  Cache-Control: public, max-age=3600

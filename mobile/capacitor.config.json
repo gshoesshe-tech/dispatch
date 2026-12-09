@@ -1,0 +1,13 @@
+{
+  "appId": "com.twofly.dispatch",
+  "appName": "2FLY Dispatch",
+  "webDir": "www",
+  "server": {
+    "hostname": "2flydispatch.netlify.app",
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false,
+    "webContentsDebuggingEnabled": false
+  }
+}
