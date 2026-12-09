@@ -20,6 +20,7 @@ jobs:
       - run: npm install --prefix qa --no-audit --no-fund
       - run: google-chrome --version
       - run: npm run test:android --prefix qa
+      - run: node qa/worker-origin-check.cjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
